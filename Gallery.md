@@ -1,4 +1,4 @@
-Configuration of the screenshot in the gallery:
+Configuration of the screenshot in readme:
 
 ```lua
 local api = vim.api
